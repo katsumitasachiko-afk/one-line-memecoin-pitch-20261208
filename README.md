@@ -13,10 +13,10 @@ ends at the scale of a snail's ambition.
 
 ## Run
 
-Requires Python 3 and its standard library.
+Requires Node.js 22 or later and its standard library.
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 The program creates `/output` and writes `/output/entry.txt` as UTF-8 without a
